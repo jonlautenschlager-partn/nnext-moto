@@ -50,7 +50,7 @@
       "extracted from AS24 soft page (detail blocked for bots)"
     ],
     "site": "autoscout24.es",
-    "lastScrapedAt": "2026-12-04T10:00:05.958Z",
+    "lastScrapedAt": "2026-12-05T14:37:10.460Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -205,11 +205,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:06.198Z",
+    "lastScrapedAt": "2026-12-05T14:37:11.072Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -292,11 +294,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:06.476Z",
+    "lastScrapedAt": "2026-12-05T14:37:11.248Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -396,13 +400,13 @@
       "type": "classic"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
     "notes": [
-      "ad says 'limitada' — power capped to 35 kW (A2 restricted)"
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:06.621Z",
+    "lastScrapedAt": "2026-12-05T14:37:11.349Z",
     "a2": {
       "legal": true,
       "restricted": true,
@@ -498,13 +502,13 @@
       "type": "naked"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
     "notes": [
-      "ad says 'limitada' — power capped to 35 kW (A2 restricted)"
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:06.839Z",
+    "lastScrapedAt": "2026-12-05T14:37:11.358Z",
     "a2": {
       "legal": true,
       "restricted": true,
@@ -686,7 +690,7 @@
     "status": "active",
     "notes": [],
     "site": "moto-ocasion.com",
-    "lastScrapedAt": "2026-12-04T10:00:07.016Z",
+    "lastScrapedAt": "2026-12-05T14:37:11.366Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -776,13 +780,13 @@
       "type": "naked"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
     "notes": [
-      "ad says 'limitada' — power capped to 35 kW (A2 restricted)"
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:08.790Z",
+    "lastScrapedAt": "2026-12-05T14:37:12.414Z",
     "a2": {
       "legal": true,
       "restricted": true,
@@ -957,11 +961,13 @@
       "type": "naked"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:08.919Z",
+    "lastScrapedAt": "2026-12-05T14:37:12.423Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -1043,7 +1049,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T16:01:58.115Z",
+    "lastScrapedAt": "2026-12-05T14:37:12.431Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1123,7 +1129,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:10.711Z",
+    "lastScrapedAt": "2026-12-05T14:37:14.306Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1205,7 +1211,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:11.747Z",
+    "lastScrapedAt": "2026-12-05T14:37:15.166Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1292,10 +1298,10 @@
     "httpStatus": 200,
     "status": "active",
     "notes": [
-      "datos vía lector externo (r.jina.ai)"
+      "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:12.791Z",
+    "lastScrapedAt": "2026-12-05T14:37:19.771Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1380,7 +1386,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:14.203Z",
+    "lastScrapedAt": "2026-12-05T14:37:21.271Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1461,7 +1467,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:15.162Z",
+    "lastScrapedAt": "2026-12-05T14:37:22.192Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1561,7 +1567,7 @@
     "status": "active",
     "notes": [],
     "site": "mundimoto.com",
-    "lastScrapedAt": "2026-12-04T10:00:16.475Z",
+    "lastScrapedAt": "2026-12-05T14:37:23.153Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -2060,7 +2066,7 @@
       "ad says 'limitada' — power capped to 35 kW (A2 restricted)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:17.295Z",
+    "lastScrapedAt": "2026-12-05T14:37:23.921Z",
     "a2": {
       "legal": true,
       "restricted": true,
@@ -2984,11 +2990,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:18.529Z",
+    "lastScrapedAt": "2026-12-05T14:37:24.732Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -3253,11 +3261,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:18.750Z",
+    "lastScrapedAt": "2026-12-05T14:37:24.837Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -3713,11 +3723,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:18.939Z",
+    "lastScrapedAt": "2026-12-05T14:37:24.873Z",
     "pasteFields": [
       "year",
       "description"
@@ -3799,11 +3811,13 @@
       "type": "naked"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:19.075Z",
+    "lastScrapedAt": "2026-12-05T14:37:24.880Z",
     "pasteFields": [
       "year",
       "description"
@@ -3883,7 +3897,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:19.213Z",
+    "lastScrapedAt": "2026-12-05T14:37:24.889Z",
     "a2": {
       "legal": null,
       "restricted": false,
@@ -3952,7 +3966,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:20.966Z",
+    "lastScrapedAt": "2026-12-05T14:37:26.306Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -4021,7 +4035,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:22.595Z",
+    "lastScrapedAt": "2026-12-05T14:37:27.632Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -4097,11 +4111,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:24.150Z",
+    "lastScrapedAt": "2026-12-05T14:37:28.921Z",
     "pasteFields": [
       "year",
       "km",
@@ -4183,11 +4199,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:24.420Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.018Z",
     "pasteFields": [
       "brand",
       "model",
@@ -4270,11 +4288,13 @@
     "availability": "https://schema.org/SoldOut",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:24.714Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.062Z",
     "pasteFields": [
       "title",
       "brand",
@@ -4367,11 +4387,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:24.881Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.069Z",
     "pasteFields": [
       "year",
       "km",
@@ -4445,11 +4467,13 @@
     "availability": "https://schema.org/SoldOut",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:25.118Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.077Z",
     "a2": {
       "legal": null,
       "restricted": false,
@@ -4611,11 +4635,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:25.346Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.084Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -4780,11 +4806,13 @@
     "availability": "https://schema.org/SoldOut",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:25.575Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.092Z",
     "pasteFields": [
       "title",
       "brand",
@@ -4863,11 +4891,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:25.717Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.101Z",
     "a2": {
       "legal": null,
       "restricted": false,
@@ -4940,11 +4970,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:25.946Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.108Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -5021,11 +5053,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:26.091Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.116Z",
     "pasteFields": [
       "title",
       "brand",
@@ -5284,7 +5318,7 @@
     "status": "active",
     "notes": [],
     "site": "moto-ocasion.com",
-    "lastScrapedAt": "2026-12-04T10:00:26.218Z",
+    "lastScrapedAt": "2026-12-05T14:37:29.123Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -5441,11 +5475,13 @@
     "availability": "https://schema.org/SoldOut",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:27.781Z",
+    "lastScrapedAt": "2026-12-05T14:37:31.590Z",
     "a2": {
       "legal": null,
       "restricted": false,
@@ -5599,11 +5635,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:27.975Z",
+    "lastScrapedAt": "2026-12-05T14:37:31.598Z",
     "a2": {
       "legal": null,
       "restricted": false,
@@ -5677,7 +5715,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:28.135Z",
+    "lastScrapedAt": "2026-12-05T14:37:31.606Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -5761,11 +5799,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:29.061Z",
+    "lastScrapedAt": "2026-12-05T14:37:32.565Z",
     "pasteFields": [
       "title",
       "brand",
@@ -6213,13 +6253,13 @@
       "type": "naked"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
     "notes": [
-      "ad says 'limitada' — power capped to 35 kW (A2 restricted)"
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:29.220Z",
+    "lastScrapedAt": "2026-12-05T14:37:32.573Z",
     "pasteFields": [
       "title",
       "brand",
@@ -6302,11 +6342,13 @@
     "availability": "https://schema.org/SoldOut",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:29.360Z",
+    "lastScrapedAt": "2026-12-05T14:37:32.581Z",
     "pasteFields": [
       "description"
     ],
@@ -7049,7 +7091,7 @@
     "status": "active",
     "notes": [],
     "site": "moto-ocasion.com",
-    "lastScrapedAt": "2026-12-04T10:00:29.540Z",
+    "lastScrapedAt": "2026-12-05T14:37:32.588Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -7127,7 +7169,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:31.015Z",
+    "lastScrapedAt": "2026-12-05T14:37:34.655Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -7203,7 +7245,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:32.516Z",
+    "lastScrapedAt": "2026-12-05T14:37:36.881Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -7288,11 +7330,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:34.073Z",
+    "lastScrapedAt": "2026-12-05T14:37:38.242Z",
     "pasteFields": [
       "title",
       "brand",
@@ -7386,11 +7430,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:34.274Z",
+    "lastScrapedAt": "2026-12-05T14:37:38.342Z",
     "pasteFields": [
       "title",
       "brand",
@@ -7484,7 +7530,7 @@
     "status": "active",
     "notes": [],
     "site": "moto-ocasion.com",
-    "lastScrapedAt": "2026-12-04T10:00:34.400Z",
+    "lastScrapedAt": "2026-12-05T14:37:38.436Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -7645,7 +7691,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:35.921Z",
+    "lastScrapedAt": "2026-12-05T14:37:38.889Z",
     "a2": {
       "legal": null,
       "restricted": false,
@@ -7719,7 +7765,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:37.287Z",
+    "lastScrapedAt": "2026-12-05T14:37:40.111Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -7801,7 +7847,7 @@
     "status": "active",
     "notes": [],
     "site": "cuimo.com",
-    "lastScrapedAt": "2026-12-04T10:00:38.266Z",
+    "lastScrapedAt": "2026-12-05T14:37:41.073Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -7880,7 +7926,7 @@
     "status": "active",
     "notes": [],
     "site": "cuimo.com",
-    "lastScrapedAt": "2026-12-04T10:00:38.601Z",
+    "lastScrapedAt": "2026-12-05T14:37:42.103Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -8382,11 +8428,13 @@
     "availability": "https://schema.org/SoldOut",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:38.763Z",
+    "lastScrapedAt": "2026-12-05T14:37:42.422Z",
     "pasteFields": [
       "title",
       "brand",
@@ -8553,11 +8601,13 @@
     "availability": "https://schema.org/InStock",
     "kbModel": null,
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:38.978Z",
+    "lastScrapedAt": "2026-12-05T14:37:42.505Z",
     "pasteFields": [
       "title",
       "brand",
@@ -8642,7 +8692,7 @@
     "status": "active",
     "notes": [],
     "site": "motick.com",
-    "lastScrapedAt": "2026-12-04T10:00:39.153Z",
+    "lastScrapedAt": "2026-12-05T14:37:42.593Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -8882,11 +8932,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:39.279Z",
+    "lastScrapedAt": "2026-12-05T14:37:43.723Z",
     "pasteFields": [
       "brand",
       "model",
@@ -8970,7 +9022,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:39.502Z",
+    "lastScrapedAt": "2026-12-05T14:37:43.731Z",
     "a2": {
       "legal": false,
       "restricted": false,
@@ -9043,11 +9095,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "es.wallapop.com",
-    "lastScrapedAt": "2026-12-04T10:00:41.435Z",
+    "lastScrapedAt": "2026-12-05T14:37:45.787Z",
     "pasteFields": [
       "title",
       "brand",
@@ -9134,7 +9188,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:41.642Z",
+    "lastScrapedAt": "2026-12-05T14:37:45.795Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -9297,7 +9351,7 @@
       "datos vía lector externo (r.jina.ai)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-04T10:00:42.754Z",
+    "lastScrapedAt": "2026-12-05T14:37:46.697Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -9376,11 +9430,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "milanuncios.com",
-    "lastScrapedAt": "2026-12-04T10:00:43.809Z",
+    "lastScrapedAt": "2026-12-05T14:37:47.607Z",
     "pasteFields": [
       "title",
       "brand",
@@ -9578,11 +9634,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "milanuncios.com",
-    "lastScrapedAt": "2026-12-04T10:00:44.273Z",
+    "lastScrapedAt": "2026-12-05T14:37:47.745Z",
     "pasteFields": [
       "title",
       "brand",
@@ -9666,11 +9724,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
-    "notes": [],
+    "notes": [
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
+    ],
     "site": "milanuncios.com",
-    "lastScrapedAt": "2026-12-04T10:00:45.011Z",
+    "lastScrapedAt": "2026-12-05T14:37:47.799Z",
     "pasteFields": [
       "title",
       "brand",
@@ -9740,13 +9800,13 @@
       "type": "sport"
     },
     "scrapeStatus": "needs-manual",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
     "notes": [
-      "bot challenge page returned 200 — no data extracted"
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "milanuncios.com",
-    "lastScrapedAt": "2026-12-04T10:00:45.276Z",
+    "lastScrapedAt": "2026-12-05T14:37:47.840Z",
     "pasteFields": [
       "powerCv",
       "powerKw",
@@ -9814,13 +9874,13 @@
       "type": "sport"
     },
     "scrapeStatus": "needs-manual",
-    "httpStatus": 200,
+    "httpStatus": 403,
     "status": "active",
     "notes": [
-      "bot challenge page returned 200 — no data extracted"
+      "HTTP 403 — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "milanuncios.com",
-    "lastScrapedAt": "2026-12-04T10:00:45.424Z",
+    "lastScrapedAt": "2026-12-05T14:37:47.959Z",
     "pasteFields": [
       "km",
       "price",
