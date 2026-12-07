@@ -1040,10 +1040,10 @@
     "httpStatus": 200,
     "status": "active",
     "notes": [
-      "lector externo no disponible (The operation was aborted due to timeout)"
+      "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-07T01:35:36.095Z",
+    "lastScrapedAt": "2026-12-07T08:11:07.113Z",
     "a2": {
       "legal": true,
       "restricted": false,
