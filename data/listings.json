@@ -1048,13 +1048,13 @@
       "type": "sport"
     },
     "scrapeStatus": "ok-pasted-text",
-    "httpStatus": 200,
+    "httpStatus": 0,
     "status": "active",
     "notes": [
-      "lector externo devolvió una página sin anuncio (quizá eliminado)"
+      "HTTP network — site blocked automated access; needs paste-text or screenshot"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-13T20:11:05.821Z",
+    "lastScrapedAt": "2026-12-14T05:03:06.794Z",
     "a2": {
       "legal": true,
       "restricted": false,
