@@ -1047,10 +1047,10 @@
     "httpStatus": 200,
     "status": "active",
     "notes": [
-      "lector externo no disponible (401)"
+      "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-19T10:55:59.036Z",
+    "lastScrapedAt": "2026-12-20T09:32:34.168Z",
     "a2": {
       "legal": true,
       "restricted": false,
