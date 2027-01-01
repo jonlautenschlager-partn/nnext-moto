@@ -1056,7 +1056,7 @@
       "lector externo devolvió una página sin anuncio (quizá eliminado)"
     ],
     "site": "motos.coches.net",
-    "lastScrapedAt": "2026-12-31T13:21:16.016Z",
+    "lastScrapedAt": "2027-01-01T11:54:46.647Z",
     "a2": {
       "legal": true,
       "restricted": false,
@@ -1316,10 +1316,10 @@
       "reason": "35 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 285,
-      "max": 420,
+      "min": 255,
+      "max": 400,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-17T11:50:49.678Z",
+      "computedAt": "2027-01-01T11:54:48.618Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "pasteFields": [
@@ -3657,10 +3657,10 @@
       "reason": "Listed power 53.7 kW — needs official A2 restriction kit (stock 53.7 kW, kit exists)"
     },
     "insurance": {
-      "min": 400,
-      "max": 620,
+      "min": 360,
+      "max": 590,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-20T12:37:14.387Z",
+      "computedAt": "2027-01-01T11:54:48.625Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -5430,10 +5430,10 @@
       "reason": "No power info and no model match"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-21T11:59:32.017Z",
+      "computedAt": "2027-01-01T11:54:48.629Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -5515,10 +5515,10 @@
       "reason": "No power info and no model match"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-21T11:59:32.418Z",
+      "computedAt": "2027-01-01T11:54:48.630Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -5749,10 +5749,10 @@
       "reason": "33.088235294117645 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-22T09:32:57.280Z",
+      "computedAt": "2027-01-01T11:54:48.630Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -5937,10 +5937,10 @@
       "reason": "Listed power 50.2 kW — needs official A2 restriction kit (stock 50.2 kW, kit exists)"
     },
     "insurance": {
-      "min": 345,
-      "max": 520,
+      "min": 310,
+      "max": 495,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-22T20:02:33.759Z",
+      "computedAt": "2027-01-01T11:54:48.631Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -7125,10 +7125,10 @@
       "reason": "Listed power 50 kW — needs official A2 restriction kit (stock 50.2 kW, kit exists)"
     },
     "insurance": {
-      "min": 345,
-      "max": 520,
+      "min": 310,
+      "max": 495,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-26T09:20:53.226Z",
+      "computedAt": "2027-01-01T11:54:48.633Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -7653,10 +7653,10 @@
       "reason": "Restricted to 34.6 kW from stock 54.8 kW — legal if official A2 version"
     },
     "insurance": {
-      "min": 345,
-      "max": 520,
+      "min": 310,
+      "max": 495,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-27T12:35:09.530Z",
+      "computedAt": "2027-01-01T11:54:48.634Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -7727,10 +7727,10 @@
       "reason": "No power info and no model match"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-27T12:40:04.336Z",
+      "computedAt": "2027-01-01T11:54:48.634Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -7801,10 +7801,10 @@
       "reason": "33.088235294117645 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-27T12:40:46.173Z",
+      "computedAt": "2027-01-01T11:54:48.634Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -8381,10 +8381,10 @@
       "reason": "Listed power 50.2 kW — needs official A2 restriction kit (stock 50.2 kW, kit exists)"
     },
     "insurance": {
-      "min": 345,
-      "max": 520,
+      "min": 310,
+      "max": 495,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-28T10:24:29.834Z",
+      "computedAt": "2027-01-01T11:54:48.635Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -8477,10 +8477,10 @@
       "reason": "33.088235294117645 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-28T10:38:45.287Z",
+      "computedAt": "2027-01-01T11:54:48.636Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -8557,10 +8557,10 @@
       "reason": "33.4 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-28T11:17:07.017Z",
+      "computedAt": "2027-01-01T11:54:48.636Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -8895,10 +8895,10 @@
       "reason": "34.6 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 330,
-      "max": 505,
+      "min": 315,
+      "max": 485,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-28T15:20:01.693Z",
+      "computedAt": "2027-01-01T11:54:48.636Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -9058,10 +9058,10 @@
       "reason": "Listed power 50.2 kW — needs official A2 restriction kit (stock 50.2 kW, kit exists)"
     },
     "insurance": {
-      "min": 360,
-      "max": 545,
+      "min": 345,
+      "max": 520,
       "coverage": "terceros con grua",
-      "computedAt": "2026-10-29T09:21:47.332Z",
+      "computedAt": "2027-01-01T11:54:48.637Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
@@ -10215,10 +10215,10 @@
       "reason": "35 kW naturally <= 35 kW"
     },
     "insurance": {
-      "min": 300,
-      "max": 440,
+      "min": 285,
+      "max": 420,
       "coverage": "terceros con grua",
-      "computedAt": "2026-11-02T11:00:21.775Z",
+      "computedAt": "2027-01-01T11:54:48.638Z",
       "disclaimer": "Estimate, not a quote. Calibrated on CB125R 214 eur/yr anchor for this rider profile."
     },
     "localImages": [
